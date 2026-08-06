@@ -1,5 +1,7 @@
 # nemesis
 
+> *n.* the pursuer you cannot shake. This one remembers.
+
 A procedurally generated first-person stealth game written in Go with [Ebiten](https://ebitengine.org/) v2, hunted by an Alien-Isolation-style AI.
 
 Every run drops you into a freshly generated station — rooms and corridors threaded with crawl-height vent ducts — with one other thing aboard. Bring the generator consoles online, then reach the airlock, without being caught by a hunter that hears your footsteps, sees you in the light, stalks you through the vents, and is quietly steered toward you by a director that always knows where you are but never tells it exactly. Clear a station and you descend to the next, deeper deck — against the same hunter, which **remembers what you did**. Levels are deterministic from a seed.
