@@ -1,6 +1,6 @@
 # nemesis
 
-> *n.* the pursuer you cannot shake. This one remembers.
+> *nemesis* — retribution that remembers.
 
 A procedurally generated first-person stealth game written in Go with [Ebiten](https://ebitengine.org/) v2, hunted by an Alien-Isolation-style AI.
 
