@@ -2,7 +2,7 @@
 
 To *watch* everything below happen live, run the game with the visualiser
 window (`nemesis --visualiser`), or see the recorded demo and how to read it
-in [demos.md](demos.md) â€” regenerate it with `just demos`.
+in [Demos](Demos) â€” regenerate it with `just demos`.
 
 The hunter is built the way Alien: Isolation's xenomorph famously is: **two
 brains**. The creature itself only knows what it senses; a director above it

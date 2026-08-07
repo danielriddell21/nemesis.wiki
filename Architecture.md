@@ -26,7 +26,7 @@ sight.
 2. **`internal/sim` â€” simulation.** The whole game, headless: player movement
    in three gaits with axis-sliding collision, the noise model, doors and
    objectives, the motion tracker, thrown noisemaker decoys, locker hiding,
-   per-deck difficulty, and the hunter AI (see [ai.md](ai.md)). State advances
+   per-deck difficulty, and the hunter AI (see [How the hunter thinks](How-the-hunter-thinks)). State advances
    one fixed step at a time via an explicit `Tick`. Everything the simulation
    notices is emitted through a single `Observer` seam as structured
    observations â€” footsteps, creaks, state changes, director nudges, learning
